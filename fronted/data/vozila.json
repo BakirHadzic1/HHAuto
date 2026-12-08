@@ -1,8 +1,42 @@
 {
   "source": "https://hhauto.olx.ba/aktivni",
-  "updatedAt": "2026-12-07T17:21:23.062910+00:00",
+  "updatedAt": "2026-12-08T16:57:51.059689+00:00",
   "count": 45,
   "vehicles": [
+    {
+      "id": "65965059",
+      "name": "Porsche Macan S 3.0 Dizel 2016-UVOZ-96.185km REG.12/27",
+      "url": "https://hhauto.olx.ba/artikal/porsche-macan-s-30-dizel-2016-uvoz-96185km-reg1227-65965059",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/65965059/sm/img-1796142219-3d5c19bf6fe4.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "96.185 km",
+      "year": "2016",
+      "price": "69.999 KM",
+      "originalPrice": "",
+      "updated": "prije 2 h",
+      "labels": [
+        "Izdvojeno",
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "81356279",
+      "name": "BENDA REDSTONE 1000 R2 | 102 KS | NOVO",
+      "url": "https://hhauto.olx.ba/artikal/benda-redstone-1000-r2-102-ks-novo-81356279",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81356279/sm/img-1795279475-342562660346.jpg",
+      "condition": "Novo",
+      "fuel": "",
+      "km": "",
+      "year": "",
+      "price": "21.799 KM",
+      "originalPrice": "24.900 KM",
+      "updated": "prije 5 h",
+      "labels": [
+        "Izdvojeno",
+        "Dostupno odmah"
+      ]
+    },
     {
       "id": "81180164",
       "name": "Škoda Octavia 2013 2.0 TDI 4X4 REGISTROVANA 12/26",
@@ -14,7 +48,7 @@
       "year": "2013",
       "price": "12.700 KM",
       "originalPrice": "13.500 KM",
-      "updated": "prije 18 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -30,7 +64,7 @@
       "year": "2019",
       "price": "29.750 KM",
       "originalPrice": "30.999 KM",
-      "updated": "prije 20 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -46,7 +80,7 @@
       "year": "2015",
       "price": "17.500 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -62,7 +96,7 @@
       "year": "",
       "price": "23.900 KM",
       "originalPrice": "25.900 KM",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -78,7 +112,7 @@
       "year": "2013",
       "price": "5.999 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -94,7 +128,7 @@
       "year": "2009",
       "price": "6.599 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -110,7 +144,7 @@
       "year": "2022",
       "price": "30.999 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": []
     },
     {
@@ -124,7 +158,7 @@
       "year": "2018",
       "price": "32.999 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -140,7 +174,7 @@
       "year": "2014",
       "price": "12.999 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -156,7 +190,7 @@
       "year": "2026",
       "price": "15.900 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -172,7 +206,7 @@
       "year": "2026",
       "price": "15.900 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -188,23 +222,7 @@
       "year": "2022",
       "price": "28.999 KM",
       "originalPrice": "",
-      "updated": "Jučer",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "81356279",
-      "name": "BENDA REDSTONE 1000 R2 | 102 KS | NOVO",
-      "url": "https://hhauto.olx.ba/artikal/benda-redstone-1000-r2-102-ks-novo-81356279",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81356279/sm/img-1795279475-342562660346.jpg",
-      "condition": "Novo",
-      "fuel": "",
-      "km": "",
-      "year": "",
-      "price": "21.799 KM",
-      "originalPrice": "24.900 KM",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -220,7 +238,7 @@
       "year": "2013",
       "price": "13.999 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -236,7 +254,7 @@
       "year": "2022",
       "price": "57.999 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -252,7 +270,7 @@
       "year": "2020",
       "price": "34.900 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -268,7 +286,7 @@
       "year": "2026",
       "price": "20.500 KM",
       "originalPrice": "",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -284,7 +302,7 @@
       "year": "2018",
       "price": "37.900 KM",
       "originalPrice": "",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -322,22 +340,6 @@
       ]
     },
     {
-      "id": "65965059",
-      "name": "Porsche Macan S 3.0 Dizel 2016-UVOZ-96.185km REG.12/27",
-      "url": "https://hhauto.olx.ba/artikal/porsche-macan-s-30-dizel-2016-uvoz-96185km-reg1227-65965059",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/65965059/sm/img-1796142219-3d5c19bf6fe4.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "96.185 km",
-      "year": "2016",
-      "price": "69.999 KM",
-      "originalPrice": "",
-      "updated": "prije 4 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
       "id": "75744316",
       "name": "BMW X6 M50d 12/2020 REGISTROVAN 11/2027",
       "url": "https://hhauto.olx.ba/artikal/bmw-x6-m50d-122020-registrovan-112027-75744316",
@@ -364,7 +366,7 @@
       "year": "2019",
       "price": "21.900 KM",
       "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -380,23 +382,7 @@
       "year": "2013",
       "price": "Na upit",
       "originalPrice": "",
-      "updated": "prije 4 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "79390107",
-      "name": "Volkswagen T5 Multivan 2014 2.0 TDI REGISTROVAN 7/2027",
-      "url": "https://hhauto.olx.ba/artikal/volkswagen-t5-multivan-2014-20-tdi-registrovan-72027-79390107",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/79390107/sm/img-1789221423-0fe625dfd9bb.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "299.554 km",
-      "year": "2014",
-      "price": "34.999 KM",
-      "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -412,7 +398,23 @@
       "year": "2011",
       "price": "6.900 KM",
       "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "79390107",
+      "name": "Volkswagen T5 Multivan 2014 2.0 TDI REGISTROVAN 7/2027",
+      "url": "https://hhauto.olx.ba/artikal/volkswagen-t5-multivan-2014-20-tdi-registrovan-72027-79390107",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/79390107/sm/img-1789221423-0fe625dfd9bb.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "299.554 km",
+      "year": "2014",
+      "price": "34.999 KM",
+      "originalPrice": "",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -428,7 +430,7 @@
       "year": "2012",
       "price": "6.999 KM",
       "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -444,7 +446,7 @@
       "year": "2011",
       "price": "7.999 KM",
       "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -460,7 +462,7 @@
       "year": "2012",
       "price": "12.500 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -476,7 +478,7 @@
       "year": "2018",
       "price": "18.500 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -650,7 +652,7 @@
       "year": "2014",
       "price": "Na upit",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -666,7 +668,7 @@
       "year": "2020",
       "price": "18.999 KM",
       "originalPrice": "",
-      "updated": "prije 7 dana",
+      "updated": "prije 8 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -682,7 +684,7 @@
       "year": "2019",
       "price": "19.999 KM",
       "originalPrice": "",
-      "updated": "prije 7 dana",
+      "updated": "prije 8 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -698,7 +700,7 @@
       "year": "2018",
       "price": "45.999 KM",
       "originalPrice": "",
-      "updated": "prije 24 dana",
+      "updated": "prije 25 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -714,7 +716,7 @@
       "year": "2020",
       "price": "129.000 KM",
       "originalPrice": "",
-      "updated": "prije 2 mj.",
+      "updated": "prije 3 mj.",
       "labels": [
         "Dostupno odmah"
       ]

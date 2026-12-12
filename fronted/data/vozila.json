@@ -1,6 +1,6 @@
 {
   "source": "https://hhauto.olx.ba/aktivni",
-  "updatedAt": "2026-12-11T22:11:59.835868+00:00",
+  "updatedAt": "2026-12-12T20:55:40.034580+00:00",
   "count": 44,
   "vehicles": [
     {
@@ -14,7 +14,7 @@
       "year": "2015",
       "price": "15.999 KM",
       "originalPrice": "17.500 KM",
-      "updated": "prije 2 h",
+      "updated": "prije 44 min",
       "labels": [
         "Izdvojeno",
         "Dostupno odmah"
@@ -29,8 +29,58 @@
       "fuel": "dizel",
       "km": "281.796 km",
       "year": "2018",
-      "price": "37.900 KM",
-      "originalPrice": "",
+      "price": "35.999 KM",
+      "originalPrice": "37.900 KM",
+      "updated": "prije 45 min",
+      "labels": [
+        "Izdvojeno",
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "65965059",
+      "name": "Porsche Macan S 3.0 Dizel 2016-UVOZ-96.185km REG.12/27",
+      "url": "https://hhauto.olx.ba/artikal/porsche-macan-s-30-dizel-2016-uvoz-96185km-reg1227-65965059",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/65965059/sm/img-1796142219-3d5c19bf6fe4.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "96.185 km",
+      "year": "2016",
+      "price": "67.999 KM",
+      "originalPrice": "69.999 KM",
+      "updated": "prije 1 h",
+      "labels": [
+        "Izdvojeno",
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "79722545",
+      "name": "Škoda Octavia 2.0 TDI DSG 12/2022 UVOZ",
+      "url": "https://hhauto.olx.ba/artikal/skoda-octavia-20-tdi-dsg-122022-uvoz-79722545",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/79722545/sm/img-1790868064-3d7e199e424d.jpeg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "216.196 km",
+      "year": "2022",
+      "price": "29.500 KM",
+      "originalPrice": "30.999 KM",
+      "updated": "prije 1 h",
+      "labels": [
+        "Izdvojeno"
+      ]
+    },
+    {
+      "id": "81789483",
+      "name": "Volkswagen Golf 2019 2.0 TDI DSG UVOZ DE",
+      "url": "https://hhauto.olx.ba/artikal/volkswagen-golf-2019-20-tdi-dsg-uvoz-de-81789483",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81789483/sm/img-1796136823-56129b9fb75d.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "218.485 km",
+      "year": "2019",
+      "price": "19.999 KM",
+      "originalPrice": "21.900 KM",
       "updated": "prije 2 h",
       "labels": [
         "Izdvojeno",
@@ -48,9 +98,8 @@
       "year": "2019",
       "price": "28.999 KM",
       "originalPrice": "30.999 KM",
-      "updated": "prije 2 h",
+      "updated": "prije 1 h",
       "labels": [
-        "Izdvojeno",
         "Dostupno odmah"
       ]
     },
@@ -65,7 +114,7 @@
       "year": "2010",
       "price": "7.900 KM",
       "originalPrice": "",
-      "updated": "prije 7 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -81,7 +130,7 @@
       "year": "2020",
       "price": "18.999 KM",
       "originalPrice": "",
-      "updated": "prije 7 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -97,7 +146,7 @@
       "year": "2012",
       "price": "32.999 KM",
       "originalPrice": "",
-      "updated": "prije 7 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -113,7 +162,7 @@
       "year": "2014",
       "price": "7.900 KM",
       "originalPrice": "",
-      "updated": "prije 7 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -129,7 +178,7 @@
       "year": "2018",
       "price": "18.500 KM",
       "originalPrice": "",
-      "updated": "prije 7 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -145,7 +194,7 @@
       "year": "2012",
       "price": "6.999 KM",
       "originalPrice": "",
-      "updated": "prije 7 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -161,23 +210,7 @@
       "year": "2011",
       "price": "6.900 KM",
       "originalPrice": "",
-      "updated": "prije 7 h",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "81789483",
-      "name": "Volkswagen Golf 2019 2.0 TDI DSG UVOZ DE",
-      "url": "https://hhauto.olx.ba/artikal/volkswagen-golf-2019-20-tdi-dsg-uvoz-de-81789483",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81789483/sm/img-1796136823-56129b9fb75d.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "218.485 km",
-      "year": "2019",
-      "price": "21.900 KM",
-      "originalPrice": "",
-      "updated": "prije 7 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -193,7 +226,7 @@
       "year": "2015",
       "price": "16.999 KM",
       "originalPrice": "",
-      "updated": "prije 11 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -209,7 +242,7 @@
       "year": "2015",
       "price": "59.999 KM",
       "originalPrice": "",
-      "updated": "prije 11 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -225,7 +258,7 @@
       "year": "2020",
       "price": "129.000 KM",
       "originalPrice": "",
-      "updated": "prije 11 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -241,7 +274,7 @@
       "year": "2013",
       "price": "Na upit",
       "originalPrice": "",
-      "updated": "prije 11 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -257,7 +290,7 @@
       "year": "2014",
       "price": "34.999 KM",
       "originalPrice": "",
-      "updated": "prije 11 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -273,7 +306,7 @@
       "year": "2012",
       "price": "11.999 KM",
       "originalPrice": "",
-      "updated": "prije 11 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -289,7 +322,7 @@
       "year": "2011",
       "price": "8.750 KM",
       "originalPrice": "",
-      "updated": "prije 11 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -305,7 +338,7 @@
       "year": "2020",
       "price": "69.999 KM",
       "originalPrice": "",
-      "updated": "prije 11 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -321,7 +354,7 @@
       "year": "2019",
       "price": "15.999 KM",
       "originalPrice": "",
-      "updated": "prije 11 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -337,7 +370,7 @@
       "year": "2013",
       "price": "11.900 KM",
       "originalPrice": "",
-      "updated": "prije 11 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -353,7 +386,7 @@
       "year": "2010",
       "price": "6.900 KM",
       "originalPrice": "",
-      "updated": "prije 11 h",
+      "updated": "Jučer",
       "labels": []
     },
     {
@@ -367,7 +400,7 @@
       "year": "2014",
       "price": "18.999 KM",
       "originalPrice": "",
-      "updated": "prije 11 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -383,7 +416,7 @@
       "year": "2019",
       "price": "19.999 KM",
       "originalPrice": "",
-      "updated": "prije 11 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -399,7 +432,7 @@
       "year": "2011",
       "price": "6.999 KM",
       "originalPrice": "",
-      "updated": "prije 12 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -414,22 +447,6 @@
       "km": "324.843 km",
       "year": "2011",
       "price": "7.999 KM",
-      "originalPrice": "",
-      "updated": "Jučer",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "65965059",
-      "name": "Porsche Macan S 3.0 Dizel 2016-UVOZ-96.185km REG.12/27",
-      "url": "https://hhauto.olx.ba/artikal/porsche-macan-s-30-dizel-2016-uvoz-96185km-reg1227-65965059",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/65965059/sm/img-1796142219-3d5c19bf6fe4.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "96.185 km",
-      "year": "2016",
-      "price": "69.999 KM",
       "originalPrice": "",
       "updated": "prije 2 dana",
       "labels": [
@@ -447,7 +464,7 @@
       "year": "",
       "price": "21.799 KM",
       "originalPrice": "24.900 KM",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -463,7 +480,7 @@
       "year": "2013",
       "price": "13.500 KM",
       "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -479,7 +496,7 @@
       "year": "",
       "price": "23.900 KM",
       "originalPrice": "25.900 KM",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -495,7 +512,7 @@
       "year": "2013",
       "price": "5.999 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -511,24 +528,10 @@
       "year": "2009",
       "price": "6.599 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
-    },
-    {
-      "id": "79722545",
-      "name": "Škoda Octavia 2.0 TDI DSG 12/2022 UVOZ",
-      "url": "https://hhauto.olx.ba/artikal/skoda-octavia-20-tdi-dsg-122022-uvoz-79722545",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/79722545/sm/img-1790868064-3d7e199e424d.jpeg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "216.196 km",
-      "year": "2022",
-      "price": "30.999 KM",
-      "originalPrice": "",
-      "updated": "prije 5 dana",
-      "labels": []
     },
     {
       "id": "81106131",
@@ -541,7 +544,7 @@
       "year": "2018",
       "price": "32.999 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -557,7 +560,7 @@
       "year": "2014",
       "price": "12.999 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -573,7 +576,7 @@
       "year": "2026",
       "price": "15.900 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -589,7 +592,7 @@
       "year": "2026",
       "price": "15.900 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -605,7 +608,7 @@
       "year": "2022",
       "price": "28.999 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -621,7 +624,7 @@
       "year": "2013",
       "price": "13.999 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -637,7 +640,7 @@
       "year": "2022",
       "price": "57.999 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -653,7 +656,7 @@
       "year": "2020",
       "price": "34.900 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -669,7 +672,7 @@
       "year": "2026",
       "price": "20.500 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -685,7 +688,7 @@
       "year": "2015",
       "price": "16.999 KM",
       "originalPrice": "",
-      "updated": "prije 10 dana",
+      "updated": "prije 11 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -701,7 +704,7 @@
       "year": "2018",
       "price": "45.999 KM",
       "originalPrice": "",
-      "updated": "prije 28 dana",
+      "updated": "prije 29 dana",
       "labels": [
         "Dostupno odmah"
       ]

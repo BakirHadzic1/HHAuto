@@ -1,8 +1,41 @@
 {
   "source": "https://hhauto.olx.ba/aktivni",
-  "updatedAt": "2026-12-14T23:02:04.562958+00:00",
-  "count": 43,
+  "updatedAt": "2026-12-16T01:25:09.550226+00:00",
+  "count": 44,
   "vehicles": [
+    {
+      "id": "74971013",
+      "name": "Ford Focus 1.5 TDCI 2020 UVOZ",
+      "url": "https://hhauto.olx.ba/artikal/ford-focus-15-tdci-2020-uvoz-74971013",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/74971013/sm/img-1773242756-35fcd9fd6dbd.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "182.078 km",
+      "year": "2020",
+      "price": "17.900 KM",
+      "originalPrice": "18.999 KM",
+      "updated": "prije 1 h",
+      "labels": [
+        "Izdvojeno",
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "81180164",
+      "name": "Škoda Octavia 2013 2.0 TDI 4X4 REGISTROVANA 12/26",
+      "url": "https://hhauto.olx.ba/artikal/skoda-octavia-2013-20-tdi-4x4-registrovana-1226-81180164",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81180164/sm/img-1794664317-7bccecb10777.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "370.122 km",
+      "year": "2013",
+      "price": "11.999 KM",
+      "originalPrice": "13.500 KM",
+      "updated": "prije 2 h",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
     {
       "id": "81106131",
       "name": "Škoda Karoq 2.0 TDI 4X4 UVOZ DE",
@@ -14,7 +47,7 @@
       "year": "2018",
       "price": "30.999 KM",
       "originalPrice": "32.999 KM",
-      "updated": "prije 1 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -30,7 +63,7 @@
       "year": "2022",
       "price": "27.999 KM",
       "originalPrice": "28.999 KM",
-      "updated": "prije 2 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -44,9 +77,9 @@
       "fuel": "dizel",
       "km": "96.185 km",
       "year": "2016",
-      "price": "67.999 KM",
-      "originalPrice": "69.999 KM",
-      "updated": "prije 3 h",
+      "price": "69.999 KM",
+      "originalPrice": "",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -62,7 +95,7 @@
       "year": "2022",
       "price": "29.500 KM",
       "originalPrice": "30.999 KM",
-      "updated": "prije 6 h",
+      "updated": "Jučer",
       "labels": []
     },
     {
@@ -76,7 +109,7 @@
       "year": "2019",
       "price": "19.999 KM",
       "originalPrice": "21.900 KM",
-      "updated": "prije 7 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -92,7 +125,7 @@
       "year": "2013",
       "price": "10.900 KM",
       "originalPrice": "",
-      "updated": "prije 7 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -108,7 +141,7 @@
       "year": "2026",
       "price": "15.900 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -124,7 +157,7 @@
       "year": "",
       "price": "23.900 KM",
       "originalPrice": "25.900 KM",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -140,7 +173,7 @@
       "year": "2009",
       "price": "6.599 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -156,7 +189,7 @@
       "year": "2013",
       "price": "5.999 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -172,7 +205,7 @@
       "year": "2014",
       "price": "12.999 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -188,7 +221,7 @@
       "year": "2013",
       "price": "13.999 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -204,7 +237,7 @@
       "year": "2026",
       "price": "15.900 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -220,7 +253,7 @@
       "year": "2022",
       "price": "57.999 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -236,7 +269,7 @@
       "year": "2020",
       "price": "33.900 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -252,7 +285,7 @@
       "year": "2026",
       "price": "20.500 KM",
       "originalPrice": "",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -268,7 +301,7 @@
       "year": "2015",
       "price": "15.999 KM",
       "originalPrice": "17.500 KM",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -282,9 +315,9 @@
       "fuel": "dizel",
       "km": "281.796 km",
       "year": "2018",
-      "price": "35.999 KM",
-      "originalPrice": "37.900 KM",
-      "updated": "Jučer",
+      "price": "37.900 KM",
+      "originalPrice": "",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -300,7 +333,7 @@
       "year": "2019",
       "price": "28.999 KM",
       "originalPrice": "30.999 KM",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -316,23 +349,7 @@
       "year": "2010",
       "price": "7.900 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "74971013",
-      "name": "Ford Focus 1.5 TDCI 2020 UVOZ",
-      "url": "https://hhauto.olx.ba/artikal/ford-focus-15-tdci-2020-uvoz-74971013",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/74971013/sm/img-1773242756-35fcd9fd6dbd.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "182.078 km",
-      "year": "2020",
-      "price": "18.999 KM",
-      "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -348,7 +365,7 @@
       "year": "2012",
       "price": "32.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -364,7 +381,7 @@
       "year": "2014",
       "price": "7.900 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -380,7 +397,7 @@
       "year": "2018",
       "price": "18.500 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -396,7 +413,7 @@
       "year": "2012",
       "price": "6.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -412,7 +429,7 @@
       "year": "2011",
       "price": "6.900 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -428,7 +445,7 @@
       "year": "2015",
       "price": "16.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -444,7 +461,7 @@
       "year": "2015",
       "price": "59.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -460,7 +477,7 @@
       "year": "2020",
       "price": "129.000 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -476,7 +493,7 @@
       "year": "2013",
       "price": "Na upit",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -492,7 +509,7 @@
       "year": "2014",
       "price": "34.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -508,7 +525,7 @@
       "year": "2012",
       "price": "11.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -524,7 +541,7 @@
       "year": "2011",
       "price": "8.750 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -540,7 +557,7 @@
       "year": "2020",
       "price": "69.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -556,7 +573,7 @@
       "year": "2019",
       "price": "15.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -572,7 +589,7 @@
       "year": "2010",
       "price": "6.900 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": []
     },
     {
@@ -586,7 +603,7 @@
       "year": "2014",
       "price": "18.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -602,7 +619,7 @@
       "year": "2019",
       "price": "19.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -618,7 +635,7 @@
       "year": "2011",
       "price": "6.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -634,7 +651,7 @@
       "year": "2011",
       "price": "7.999 KM",
       "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -650,7 +667,7 @@
       "year": "",
       "price": "21.799 KM",
       "originalPrice": "24.900 KM",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -666,7 +683,7 @@
       "year": "2015",
       "price": "16.999 KM",
       "originalPrice": "",
-      "updated": "prije 13 dana",
+      "updated": "prije 14 dana",
       "labels": [
         "Dostupno odmah"
       ]

@@ -1,8 +1,59 @@
 {
   "source": "https://hhauto.olx.ba/aktivni",
-  "updatedAt": "2026-12-17T11:49:22.885415+00:00",
+  "updatedAt": "2026-12-18T11:29:41.075113+00:00",
   "count": 44,
   "vehicles": [
+    {
+      "id": "75744316",
+      "name": "BMW X6 M50d 12/2020 REGISTROVAN 11/2027",
+      "url": "https://hhauto.olx.ba/artikal/bmw-x6-m50d-122020-registrovan-112027-75744316",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/75744316/sm/img-1775911056-14d49cb993d5.jpeg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "104.115 km",
+      "year": "2020",
+      "price": "125.000 KM",
+      "originalPrice": "129.000 KM",
+      "updated": "prije 8 min",
+      "labels": [
+        "Izdvojeno",
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "81789483",
+      "name": "Volkswagen Golf 2019 2.0 TDI DSG UVOZ DE",
+      "url": "https://hhauto.olx.ba/artikal/volkswagen-golf-2019-20-tdi-dsg-uvoz-de-81789483",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81789483/sm/img-1796136823-56129b9fb75d.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "218.485 km",
+      "year": "2019",
+      "price": "19.999 KM",
+      "originalPrice": "21.900 KM",
+      "updated": "prije 30 min",
+      "labels": [
+        "Izdvojeno",
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "81180164",
+      "name": "Škoda Octavia 2013 2.0 TDI 4X4 REGISTROVANA 12/26",
+      "url": "https://hhauto.olx.ba/artikal/skoda-octavia-2013-20-tdi-4x4-registrovana-1226-81180164",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81180164/sm/img-1794664317-7bccecb10777.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "370.122 km",
+      "year": "2013",
+      "price": "11.999 KM",
+      "originalPrice": "13.500 KM",
+      "updated": "prije 31 min",
+      "labels": [
+        "Izdvojeno",
+        "Dostupno odmah"
+      ]
+    },
     {
       "id": "74971013",
       "name": "Ford Focus 1.5 TDCI 2020 UVOZ",
@@ -14,9 +65,24 @@
       "year": "2020",
       "price": "17.900 KM",
       "originalPrice": "18.999 KM",
-      "updated": "prije 2 h",
+      "updated": "prije 17 h",
       "labels": [
-        "Izdvojeno",
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "77509370",
+      "name": "Seat Ibiza 1.2 Tdi 2011 Uvoz NL",
+      "url": "https://hhauto.olx.ba/artikal/seat-ibiza-12-tdi-2011-uvoz-nl-77509370",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/77509370/sm/img-1781965830-6d3057add098.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "300.407 km",
+      "year": "2011",
+      "price": "6.900 KM",
+      "originalPrice": "",
+      "updated": "prije 18 h",
+      "labels": [
         "Dostupno odmah"
       ]
     },
@@ -31,7 +97,7 @@
       "year": "",
       "price": "21.799 KM",
       "originalPrice": "24.900 KM",
-      "updated": "prije 12 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -47,22 +113,6 @@
       "year": "2018",
       "price": "17.900 KM",
       "originalPrice": "",
-      "updated": "prije 20 h",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "81180164",
-      "name": "Škoda Octavia 2013 2.0 TDI 4X4 REGISTROVANA 12/26",
-      "url": "https://hhauto.olx.ba/artikal/skoda-octavia-2013-20-tdi-4x4-registrovana-1226-81180164",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81180164/sm/img-1794664317-7bccecb10777.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "370.122 km",
-      "year": "2013",
-      "price": "11.999 KM",
-      "originalPrice": "13.500 KM",
       "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
@@ -79,7 +129,7 @@
       "year": "2018",
       "price": "30.999 KM",
       "originalPrice": "32.999 KM",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -95,7 +145,7 @@
       "year": "2022",
       "price": "28.999 KM",
       "originalPrice": "",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -111,7 +161,7 @@
       "year": "2016",
       "price": "69.999 KM",
       "originalPrice": "",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -127,24 +177,8 @@
       "year": "2022",
       "price": "29.500 KM",
       "originalPrice": "30.999 KM",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
       "labels": []
-    },
-    {
-      "id": "81789483",
-      "name": "Volkswagen Golf 2019 2.0 TDI DSG UVOZ DE",
-      "url": "https://hhauto.olx.ba/artikal/volkswagen-golf-2019-20-tdi-dsg-uvoz-de-81789483",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81789483/sm/img-1796136823-56129b9fb75d.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "218.485 km",
-      "year": "2019",
-      "price": "19.999 KM",
-      "originalPrice": "21.900 KM",
-      "updated": "prije 2 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
     },
     {
       "id": "81180349",
@@ -157,7 +191,7 @@
       "year": "2013",
       "price": "10.900 KM",
       "originalPrice": "",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -173,7 +207,7 @@
       "year": "2026",
       "price": "15.900 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -189,7 +223,7 @@
       "year": "",
       "price": "23.900 KM",
       "originalPrice": "25.900 KM",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -205,7 +239,7 @@
       "year": "2009",
       "price": "6.599 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -221,7 +255,7 @@
       "year": "2013",
       "price": "5.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -237,7 +271,7 @@
       "year": "2014",
       "price": "12.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -253,7 +287,7 @@
       "year": "2013",
       "price": "13.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -269,7 +303,7 @@
       "year": "2026",
       "price": "15.900 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -285,7 +319,7 @@
       "year": "2022",
       "price": "57.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -301,7 +335,7 @@
       "year": "2020",
       "price": "33.900 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -317,7 +351,7 @@
       "year": "2026",
       "price": "20.500 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -331,9 +365,9 @@
       "fuel": "dizel",
       "km": "321.399 km",
       "year": "2015",
-      "price": "15.999 KM",
-      "originalPrice": "17.500 KM",
-      "updated": "prije 4 dana",
+      "price": "17.500 KM",
+      "originalPrice": "",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -349,7 +383,7 @@
       "year": "2018",
       "price": "35.999 KM",
       "originalPrice": "37.900 KM",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -365,7 +399,7 @@
       "year": "2019",
       "price": "28.999 KM",
       "originalPrice": "30.999 KM",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -381,7 +415,7 @@
       "year": "2010",
       "price": "7.900 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -397,7 +431,7 @@
       "year": "2012",
       "price": "32.999 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -413,7 +447,7 @@
       "year": "2014",
       "price": "7.900 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -429,23 +463,7 @@
       "year": "2012",
       "price": "6.999 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "77509370",
-      "name": "Seat Ibiza 1.2 Tdi 2011 Uvoz NL",
-      "url": "https://hhauto.olx.ba/artikal/seat-ibiza-12-tdi-2011-uvoz-nl-77509370",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/77509370/sm/img-1781965830-6d3057add098.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "300.407 km",
-      "year": "2011",
-      "price": "6.900 KM",
-      "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -461,7 +479,7 @@
       "year": "2015",
       "price": "16.999 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -477,23 +495,7 @@
       "year": "2015",
       "price": "59.999 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "75744316",
-      "name": "BMW X6 M50d 12/2020 REGISTROVAN 11/2027",
-      "url": "https://hhauto.olx.ba/artikal/bmw-x6-m50d-122020-registrovan-112027-75744316",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/75744316/sm/img-1775911056-14d49cb993d5.jpeg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "104.115 km",
-      "year": "2020",
-      "price": "129.000 KM",
-      "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -509,7 +511,7 @@
       "year": "2013",
       "price": "Na upit",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -525,7 +527,7 @@
       "year": "2014",
       "price": "34.999 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -541,7 +543,7 @@
       "year": "2012",
       "price": "11.999 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -557,7 +559,7 @@
       "year": "2011",
       "price": "8.750 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -573,7 +575,7 @@
       "year": "2020",
       "price": "69.999 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -589,7 +591,7 @@
       "year": "2019",
       "price": "15.999 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -605,7 +607,7 @@
       "year": "2010",
       "price": "6.900 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": []
     },
     {
@@ -619,7 +621,7 @@
       "year": "2014",
       "price": "18.999 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -635,7 +637,7 @@
       "year": "2019",
       "price": "19.999 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -651,7 +653,7 @@
       "year": "2011",
       "price": "6.999 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -667,7 +669,7 @@
       "year": "2011",
       "price": "7.999 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -683,7 +685,7 @@
       "year": "2015",
       "price": "16.999 KM",
       "originalPrice": "",
-      "updated": "prije 15 dana",
+      "updated": "prije 16 dana",
       "labels": [
         "Dostupno odmah"
       ]

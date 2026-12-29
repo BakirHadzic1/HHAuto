@@ -1,8 +1,25 @@
 {
   "source": "https://hhauto.olx.ba/aktivni",
-  "updatedAt": "2026-12-28T14:40:16.526478+00:00",
-  "count": 45,
+  "updatedAt": "2026-12-29T13:47:40.172920+00:00",
+  "count": 44,
   "vehicles": [
+    {
+      "id": "81544620",
+      "name": "VW Tiguan 2.0 TDI 4x4 DSG 360 2018 GOD.",
+      "url": "https://hhauto.olx.ba/artikal/vw-tiguan-20-tdi-4x4-dsg-360-2018-god-81544620",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81544620/sm/img-1795892029-752e69796027.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "281.796 km",
+      "year": "2018",
+      "price": "35.900 KM",
+      "originalPrice": "37.900 KM",
+      "updated": "prije 1 h",
+      "labels": [
+        "Izdvojeno",
+        "Dostupno odmah"
+      ]
+    },
     {
       "id": "79722545",
       "name": "Škoda Octavia 2.0 TDI DSG 12/2022 UVOZ",
@@ -14,8 +31,219 @@
       "year": "2022",
       "price": "28.999 KM",
       "originalPrice": "30.999 KM",
-      "updated": "prije 19 h",
-      "labels": []
+      "updated": "prije 1 h",
+      "labels": [
+        "Izdvojeno"
+      ]
+    },
+    {
+      "id": "75744316",
+      "name": "BMW X6 M50d 12/2020 REGISTROVAN 11/2027",
+      "url": "https://hhauto.olx.ba/artikal/bmw-x6-m50d-122020-registrovan-112027-75744316",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/75744316/sm/img-1775911056-14d49cb993d5.jpeg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "104.115 km",
+      "year": "2020",
+      "price": "129.000 KM",
+      "originalPrice": "",
+      "updated": "prije 2 h",
+      "labels": [
+        "Izdvojeno",
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "78070841",
+      "name": "Seat Ibiza 1.2 TDI 2012 - UVOZ -",
+      "url": "https://hhauto.olx.ba/artikal/seat-ibiza-12-tdi-2012-uvoz-78070841",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/78070841/sm/img-1784135806-1e2e9e1b8197.jpeg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "324.545 km",
+      "year": "2012",
+      "price": "6.999 KM",
+      "originalPrice": "",
+      "updated": "prije 18 h",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "80010603",
+      "name": "BENDA REDSTONE LUX 550 R2 V-TWIN 48 KS ATV",
+      "url": "https://hhauto.olx.ba/artikal/benda-redstone-lux-550-r2-v-twin-48-ks-atv-80010603",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/80010603/sm/img-1790937830-b86255f4a5a0.jpg",
+      "condition": "Polovno",
+      "fuel": "",
+      "km": "",
+      "year": "2026",
+      "price": "14.999 KM",
+      "originalPrice": "15.900 KM",
+      "updated": "prije 18 h",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "81789483",
+      "name": "Volkswagen Golf 2019 2.0 TDI DSG UVOZ DE",
+      "url": "https://hhauto.olx.ba/artikal/volkswagen-golf-2019-20-tdi-dsg-uvoz-de-81789483",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81789483/sm/img-1796136823-56129b9fb75d.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "218.485 km",
+      "year": "2019",
+      "price": "21.900 KM",
+      "originalPrice": "",
+      "updated": "prije 18 h",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "76076748",
+      "name": "Škoda Fabia 1.2 TDI 2011 UVOZ NL",
+      "url": "https://hhauto.olx.ba/artikal/skoda-fabia-12-tdi-2011-uvoz-nl-76076748",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/76076748/sm/img-1777040765-bd0b4f0ec3af.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "239.564 km",
+      "year": "2011",
+      "price": "8.750 KM",
+      "originalPrice": "",
+      "updated": "prije 18 h",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "76828545",
+      "name": "Peugeot 208 1.0 Benzin 2014 UVOZ",
+      "url": "https://hhauto.olx.ba/artikal/peugeot-208-10-benzin-2014-uvoz-76828545",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/76828545/sm/img-1779569705-ee3743c08a2a.jpg",
+      "condition": "Polovno",
+      "fuel": "benzin",
+      "km": "165.666 km",
+      "year": "2014",
+      "price": "7.900 KM",
+      "originalPrice": "",
+      "updated": "prije 18 h",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "74333901",
+      "name": "Volkswagen Polo 1.2 TDI",
+      "url": "https://hhauto.olx.ba/artikal/volkswagen-polo-12-tdi-74333901",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/74333901/sm/img-1782576537-01a13f29e706.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "200.000 km",
+      "year": "2010",
+      "price": "7.900 KM",
+      "originalPrice": "",
+      "updated": "prije 18 h",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "69005786",
+      "name": "Mercedes-Benz Vito 3.0 CDI 2012 7+1 AUTOMATIK REG. 06/27",
+      "url": "https://hhauto.olx.ba/artikal/mercedes-benz-vito-30-cdi-2012-71-automatik-reg-0627-69005786",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/69005786/sm/img-1750960178-fca9a1139bdb.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "296.356 km",
+      "year": "2012",
+      "price": "32.999 KM",
+      "originalPrice": "",
+      "updated": "prije 18 h",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "73428000",
+      "name": "Audi A4 2.0 TDI 110 KW 2015 AUTOMATIK",
+      "url": "https://hhauto.olx.ba/artikal/audi-a4-20-tdi-110-kw-2015-automatik-73428000",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/73428000/sm/img-1780510584-803c1454824c.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "258.000 km",
+      "year": "2015",
+      "price": "16.999 KM",
+      "originalPrice": "",
+      "updated": "prije 18 h",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "81253202",
+      "name": "Audi A3 2012 1.6 TDI 2012 REG 10/2027",
+      "url": "https://hhauto.olx.ba/artikal/audi-a3-2012-16-tdi-2012-reg-102027-81253202",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81253202/sm/img-1794917901-16992f1fff7c.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "210.124 km",
+      "year": "2012",
+      "price": "11.999 KM",
+      "originalPrice": "",
+      "updated": "prije 18 h",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "79378665",
+      "name": "LINHAI 1000 2026 NOVO Registrovan 10/2027 kofer",
+      "url": "https://hhauto.olx.ba/artikal/linhai-1000-2026-novo-registrovan-102027-kofer-79378665",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/79378665/sm/img-1788718350-5b17bb7f0a00.jpg",
+      "condition": "Novo",
+      "fuel": "",
+      "km": "",
+      "year": "2026",
+      "price": "20.500 KM",
+      "originalPrice": "",
+      "updated": "prije 18 h",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "81180164",
+      "name": "Škoda Octavia 2013 2.0 TDI 4X4 REGISTROVANA 12/26",
+      "url": "https://hhauto.olx.ba/artikal/skoda-octavia-2013-20-tdi-4x4-registrovana-1226-81180164",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81180164/sm/img-1794664317-7bccecb10777.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "370.122 km",
+      "year": "2013",
+      "price": "11.999 KM",
+      "originalPrice": "13.500 KM",
+      "updated": "prije 18 h",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "68411495",
+      "name": "Audi A6 50 TDI 2020 QUATTRO VIRTUAL 360 REG. 05/2027",
+      "url": "https://hhauto.olx.ba/artikal/audi-a6-50-tdi-2020-quattro-virtual-360-reg-052027-68411495",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/68411495/sm/img-1748244032-7abc89f9df4c.jpg",
+      "condition": "Polovno",
+      "fuel": "dizel",
+      "km": "102.105 km",
+      "year": "2020",
+      "price": "69.999 KM",
+      "originalPrice": "",
+      "updated": "prije 18 h",
+      "labels": [
+        "Dostupno odmah"
+      ]
     },
     {
       "id": "81355740",
@@ -28,7 +256,7 @@
       "year": "",
       "price": "23.900 KM",
       "originalPrice": "25.900 KM",
-      "updated": "Jučer",
+      "updated": "prije 2 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -60,7 +288,7 @@
       "year": "2010",
       "price": "6.900 KM",
       "originalPrice": "",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
       "labels": []
     },
     {
@@ -74,7 +302,7 @@
       "year": "2019",
       "price": "19.999 KM",
       "originalPrice": "",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -90,23 +318,7 @@
       "year": "2011",
       "price": "6.999 KM",
       "originalPrice": "",
-      "updated": "prije 2 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "77555741",
-      "name": "Volkswagen e-Golf 2015 UVOZ NL",
-      "url": "https://hhauto.olx.ba/artikal/volkswagen-e-golf-2015-uvoz-nl-77555741",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/77555741/sm/img-1782155763-2321c81a912b.jpg",
-      "condition": "Polovno",
-      "fuel": "elektro",
-      "km": "223.889 km",
-      "year": "2015",
-      "price": "16.999 KM",
-      "originalPrice": "",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -122,7 +334,23 @@
       "year": "2011",
       "price": "7.999 KM",
       "originalPrice": "",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "77555741",
+      "name": "Volkswagen e-Golf 2015 UVOZ NL",
+      "url": "https://hhauto.olx.ba/artikal/volkswagen-e-golf-2015-uvoz-nl-77555741",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/77555741/sm/img-1782155763-2321c81a912b.jpg",
+      "condition": "Polovno",
+      "fuel": "elektro",
+      "km": "223.889 km",
+      "year": "2015",
+      "price": "16.999 KM",
+      "originalPrice": "",
+      "updated": "prije 3 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -138,7 +366,7 @@
       "year": "",
       "price": "14.999 KM",
       "originalPrice": "15.900 KM",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -154,7 +382,7 @@
       "year": "2019",
       "price": "28.999 KM",
       "originalPrice": "30.999 KM",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -170,7 +398,7 @@
       "year": "2013",
       "price": "5.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -186,7 +414,7 @@
       "year": "2013",
       "price": "10.900 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -202,7 +430,7 @@
       "year": "2011",
       "price": "6.900 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -218,23 +446,7 @@
       "year": "2020",
       "price": "18.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "81544620",
-      "name": "VW Tiguan 2.0 TDI 4x4 DSG 360 2018 GOD.",
-      "url": "https://hhauto.olx.ba/artikal/vw-tiguan-20-tdi-4x4-dsg-360-2018-god-81544620",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81544620/sm/img-1795892029-752e69796027.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "281.796 km",
-      "year": "2018",
-      "price": "37.900 KM",
-      "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -250,7 +462,7 @@
       "year": "2022",
       "price": "27.500 KM",
       "originalPrice": "28.999 KM",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -266,7 +478,7 @@
       "year": "2018",
       "price": "32.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -282,7 +494,7 @@
       "year": "2014",
       "price": "18.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -298,7 +510,7 @@
       "year": "2012",
       "price": "11.500 KM",
       "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -314,7 +526,7 @@
       "year": "2016",
       "price": "31.500 KM",
       "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -330,7 +542,7 @@
       "year": "",
       "price": "21.799 KM",
       "originalPrice": "24.900 KM",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -346,7 +558,7 @@
       "year": "2020",
       "price": "33.900 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -362,7 +574,7 @@
       "year": "2019",
       "price": "49.999 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -384,102 +596,6 @@
       ]
     },
     {
-      "id": "80958431",
-      "name": "Škoda Kodiaq 2.0 TDI 4X4 2022 UVOZ DE",
-      "url": "https://hhauto.olx.ba/artikal/skoda-kodiaq-20-tdi-4x4-2022-uvoz-de-80958431",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/80958431/sm/img-1797433391-856275af6f8c.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "93.523 km",
-      "year": "2022",
-      "price": "57.999 KM",
-      "originalPrice": "",
-      "updated": "prije 7 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "79378665",
-      "name": "LINHAI 1000 2026 NOVO Registrovan 10/2027 kofer",
-      "url": "https://hhauto.olx.ba/artikal/linhai-1000-2026-novo-registrovan-102027-kofer-79378665",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/79378665/sm/img-1788718350-5b17bb7f0a00.jpg",
-      "condition": "Novo",
-      "fuel": "",
-      "km": "",
-      "year": "2026",
-      "price": "20.500 KM",
-      "originalPrice": "",
-      "updated": "prije 7 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "80010603",
-      "name": "BENDA REDSTONE LUX 550 R2 V-TWIN 48 KS ATV",
-      "url": "https://hhauto.olx.ba/artikal/benda-redstone-lux-550-r2-v-twin-48-ks-atv-80010603",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/80010603/sm/img-1790937830-b86255f4a5a0.jpg",
-      "condition": "Polovno",
-      "fuel": "",
-      "km": "",
-      "year": "2026",
-      "price": "14.999 KM",
-      "originalPrice": "15.900 KM",
-      "updated": "prije 7 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "75744316",
-      "name": "BMW X6 M50d 12/2020 REGISTROVAN 11/2027",
-      "url": "https://hhauto.olx.ba/artikal/bmw-x6-m50d-122020-registrovan-112027-75744316",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/75744316/sm/img-1775911056-14d49cb993d5.jpeg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "104.115 km",
-      "year": "2020",
-      "price": "129.000 KM",
-      "originalPrice": "",
-      "updated": "prije 8 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "81789483",
-      "name": "Volkswagen Golf 2019 2.0 TDI DSG UVOZ DE",
-      "url": "https://hhauto.olx.ba/artikal/volkswagen-golf-2019-20-tdi-dsg-uvoz-de-81789483",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81789483/sm/img-1796136823-56129b9fb75d.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "218.485 km",
-      "year": "2019",
-      "price": "21.900 KM",
-      "originalPrice": "",
-      "updated": "prije 8 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "81180164",
-      "name": "Škoda Octavia 2013 2.0 TDI 4X4 REGISTROVANA 12/26",
-      "url": "https://hhauto.olx.ba/artikal/skoda-octavia-2013-20-tdi-4x4-registrovana-1226-81180164",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81180164/sm/img-1794664317-7bccecb10777.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "370.122 km",
-      "year": "2013",
-      "price": "11.999 KM",
-      "originalPrice": "13.500 KM",
-      "updated": "prije 8 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
       "id": "76046136",
       "name": "Peugeot 308 1.2 Benzin 96 kw 2019 UVOZ",
       "url": "https://hhauto.olx.ba/artikal/peugeot-308-12-benzin-96-kw-2019-uvoz-76046136",
@@ -490,55 +606,7 @@
       "year": "2019",
       "price": "15.999 KM",
       "originalPrice": "",
-      "updated": "prije 9 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "68411495",
-      "name": "Audi A6 50 TDI 2020 QUATTRO VIRTUAL 360 REG. 05/2027",
-      "url": "https://hhauto.olx.ba/artikal/audi-a6-50-tdi-2020-quattro-virtual-360-reg-052027-68411495",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/68411495/sm/img-1748244032-7abc89f9df4c.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "102.105 km",
-      "year": "2020",
-      "price": "69.999 KM",
-      "originalPrice": "",
-      "updated": "prije 9 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "76076748",
-      "name": "Škoda Fabia 1.2 TDI 2011 UVOZ NL",
-      "url": "https://hhauto.olx.ba/artikal/skoda-fabia-12-tdi-2011-uvoz-nl-76076748",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/76076748/sm/img-1777040765-bd0b4f0ec3af.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "239.564 km",
-      "year": "2011",
-      "price": "8.750 KM",
-      "originalPrice": "",
-      "updated": "prije 9 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "81253202",
-      "name": "Audi A3 2012 1.6 TDI 2012 REG 10/2027",
-      "url": "https://hhauto.olx.ba/artikal/audi-a3-2012-16-tdi-2012-reg-102027-81253202",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/81253202/sm/img-1794917901-16992f1fff7c.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "210.124 km",
-      "year": "2012",
-      "price": "11.999 KM",
-      "originalPrice": "",
-      "updated": "prije 9 dana",
+      "updated": "prije 10 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -554,87 +622,7 @@
       "year": "2014",
       "price": "34.999 KM",
       "originalPrice": "",
-      "updated": "prije 9 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "73428000",
-      "name": "Audi A4 2.0 TDI 110 KW 2015 AUTOMATIK",
-      "url": "https://hhauto.olx.ba/artikal/audi-a4-20-tdi-110-kw-2015-automatik-73428000",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/73428000/sm/img-1780510584-803c1454824c.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "258.000 km",
-      "year": "2015",
-      "price": "16.999 KM",
-      "originalPrice": "",
-      "updated": "prije 9 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "78070841",
-      "name": "Seat Ibiza 1.2 TDI 2012 - UVOZ -",
-      "url": "https://hhauto.olx.ba/artikal/seat-ibiza-12-tdi-2012-uvoz-78070841",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/78070841/sm/img-1784135806-1e2e9e1b8197.jpeg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "324.545 km",
-      "year": "2012",
-      "price": "6.999 KM",
-      "originalPrice": "",
-      "updated": "prije 9 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "76828545",
-      "name": "Peugeot 208 1.0 Benzin 2014 UVOZ",
-      "url": "https://hhauto.olx.ba/artikal/peugeot-208-10-benzin-2014-uvoz-76828545",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/76828545/sm/img-1779569705-ee3743c08a2a.jpg",
-      "condition": "Polovno",
-      "fuel": "benzin",
-      "km": "165.666 km",
-      "year": "2014",
-      "price": "7.900 KM",
-      "originalPrice": "",
-      "updated": "prije 9 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "69005786",
-      "name": "Mercedes-Benz Vito 3.0 CDI 2012 7+1 AUTOMATIK REG. 06/27",
-      "url": "https://hhauto.olx.ba/artikal/mercedes-benz-vito-30-cdi-2012-71-automatik-reg-0627-69005786",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/69005786/sm/img-1750960178-fca9a1139bdb.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "296.356 km",
-      "year": "2012",
-      "price": "32.999 KM",
-      "originalPrice": "",
-      "updated": "prije 9 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "74333901",
-      "name": "Volkswagen Polo 1.2 TDI",
-      "url": "https://hhauto.olx.ba/artikal/volkswagen-polo-12-tdi-74333901",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/74333901/sm/img-1782576537-01a13f29e706.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "200.000 km",
-      "year": "2010",
-      "price": "7.900 KM",
-      "originalPrice": "",
-      "updated": "prije 9 dana",
+      "updated": "prije 10 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -650,7 +638,7 @@
       "year": "2018",
       "price": "17.900 KM",
       "originalPrice": "",
-      "updated": "prije 11 dana",
+      "updated": "prije 12 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -666,7 +654,7 @@
       "year": "2016",
       "price": "69.999 KM",
       "originalPrice": "",
-      "updated": "prije 13 dana",
+      "updated": "prije 14 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -682,7 +670,7 @@
       "year": "2014",
       "price": "12.999 KM",
       "originalPrice": "",
-      "updated": "prije 14 dana",
+      "updated": "prije 15 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -698,7 +686,7 @@
       "year": "2015",
       "price": "17.500 KM",
       "originalPrice": "",
-      "updated": "prije 15 dana",
+      "updated": "prije 16 dana",
       "labels": [
         "Dostupno odmah"
       ]

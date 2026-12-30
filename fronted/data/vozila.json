@@ -1,7 +1,7 @@
 {
   "source": "https://hhauto.olx.ba/aktivni",
-  "updatedAt": "2026-12-29T13:47:40.172920+00:00",
-  "count": 44,
+  "updatedAt": "2026-12-30T12:59:40.701061+00:00",
+  "count": 43,
   "vehicles": [
     {
       "id": "81544620",
@@ -14,7 +14,7 @@
       "year": "2018",
       "price": "35.900 KM",
       "originalPrice": "37.900 KM",
-      "updated": "prije 1 h",
+      "updated": "prije 36 min",
       "labels": [
         "Izdvojeno",
         "Dostupno odmah"
@@ -29,9 +29,9 @@
       "fuel": "dizel",
       "km": "216.196 km",
       "year": "2022",
-      "price": "28.999 KM",
+      "price": "28.500 KM",
       "originalPrice": "30.999 KM",
-      "updated": "prije 1 h",
+      "updated": "prije 36 min",
       "labels": [
         "Izdvojeno"
       ]
@@ -47,7 +47,7 @@
       "year": "2020",
       "price": "129.000 KM",
       "originalPrice": "",
-      "updated": "prije 2 h",
+      "updated": "prije 1 h",
       "labels": [
         "Izdvojeno",
         "Dostupno odmah"
@@ -64,7 +64,7 @@
       "year": "2012",
       "price": "6.999 KM",
       "originalPrice": "",
-      "updated": "prije 18 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -78,9 +78,9 @@
       "fuel": "",
       "km": "",
       "year": "2026",
-      "price": "14.999 KM",
-      "originalPrice": "15.900 KM",
-      "updated": "prije 18 h",
+      "price": "15.900 KM",
+      "originalPrice": "",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -96,7 +96,7 @@
       "year": "2019",
       "price": "21.900 KM",
       "originalPrice": "",
-      "updated": "prije 18 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -112,7 +112,7 @@
       "year": "2011",
       "price": "8.750 KM",
       "originalPrice": "",
-      "updated": "prije 18 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -128,7 +128,7 @@
       "year": "2014",
       "price": "7.900 KM",
       "originalPrice": "",
-      "updated": "prije 18 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -144,7 +144,7 @@
       "year": "2010",
       "price": "7.900 KM",
       "originalPrice": "",
-      "updated": "prije 18 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -160,7 +160,7 @@
       "year": "2012",
       "price": "32.999 KM",
       "originalPrice": "",
-      "updated": "prije 18 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -176,7 +176,7 @@
       "year": "2015",
       "price": "16.999 KM",
       "originalPrice": "",
-      "updated": "prije 18 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -192,7 +192,7 @@
       "year": "2012",
       "price": "11.999 KM",
       "originalPrice": "",
-      "updated": "prije 18 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -208,7 +208,7 @@
       "year": "2026",
       "price": "20.500 KM",
       "originalPrice": "",
-      "updated": "prije 18 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -224,7 +224,7 @@
       "year": "2013",
       "price": "11.999 KM",
       "originalPrice": "13.500 KM",
-      "updated": "prije 18 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -240,7 +240,7 @@
       "year": "2020",
       "price": "69.999 KM",
       "originalPrice": "",
-      "updated": "prije 18 h",
+      "updated": "Jučer",
       "labels": [
         "Dostupno odmah"
       ]
@@ -256,7 +256,7 @@
       "year": "",
       "price": "23.900 KM",
       "originalPrice": "25.900 KM",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -272,7 +272,7 @@
       "year": "2019",
       "price": "30.999 KM",
       "originalPrice": "",
-      "updated": "prije 2 dana",
+      "updated": "prije 3 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -288,7 +288,7 @@
       "year": "2010",
       "price": "6.900 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": []
     },
     {
@@ -302,7 +302,7 @@
       "year": "2019",
       "price": "19.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -318,23 +318,7 @@
       "year": "2011",
       "price": "6.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "78766324",
-      "name": "Škoda Octavia 1.2 benzin 2011",
-      "url": "https://hhauto.olx.ba/artikal/skoda-octavia-12-benzin-2011-78766324",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/78766324/sm/img-1786535699-bf1d12a4e8de.jpeg",
-      "condition": "Polovno",
-      "fuel": "benzin",
-      "km": "324.843 km",
-      "year": "2011",
-      "price": "7.999 KM",
-      "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -350,7 +334,23 @@
       "year": "2015",
       "price": "16.999 KM",
       "originalPrice": "",
-      "updated": "prije 3 dana",
+      "updated": "prije 4 dana",
+      "labels": [
+        "Dostupno odmah"
+      ]
+    },
+    {
+      "id": "78766324",
+      "name": "Škoda Octavia 1.2 benzin 2011",
+      "url": "https://hhauto.olx.ba/artikal/skoda-octavia-12-benzin-2011-78766324",
+      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/78766324/sm/img-1786535699-bf1d12a4e8de.jpeg",
+      "condition": "Polovno",
+      "fuel": "benzin",
+      "km": "324.843 km",
+      "year": "2011",
+      "price": "7.999 KM",
+      "originalPrice": "",
+      "updated": "prije 4 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -363,10 +363,10 @@
       "condition": "Polovno",
       "fuel": "",
       "km": "",
-      "year": "",
-      "price": "14.999 KM",
-      "originalPrice": "15.900 KM",
-      "updated": "prije 4 dana",
+      "year": "2026",
+      "price": "15.900 KM",
+      "originalPrice": "",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -380,9 +380,9 @@
       "fuel": "dizel",
       "km": "48.314 km",
       "year": "2019",
-      "price": "28.999 KM",
-      "originalPrice": "30.999 KM",
-      "updated": "prije 4 dana",
+      "price": "30.999 KM",
+      "originalPrice": "",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -398,7 +398,7 @@
       "year": "2013",
       "price": "5.999 KM",
       "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -414,7 +414,7 @@
       "year": "2013",
       "price": "10.900 KM",
       "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -430,7 +430,7 @@
       "year": "2011",
       "price": "6.900 KM",
       "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -446,7 +446,7 @@
       "year": "2020",
       "price": "18.999 KM",
       "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -460,9 +460,9 @@
       "fuel": "dizel",
       "km": "224.426 km",
       "year": "2022",
-      "price": "27.500 KM",
-      "originalPrice": "28.999 KM",
-      "updated": "prije 4 dana",
+      "price": "28.999 KM",
+      "originalPrice": "",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -478,7 +478,7 @@
       "year": "2018",
       "price": "32.999 KM",
       "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -494,7 +494,7 @@
       "year": "2014",
       "price": "18.999 KM",
       "originalPrice": "",
-      "updated": "prije 4 dana",
+      "updated": "prije 5 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -510,7 +510,7 @@
       "year": "2012",
       "price": "11.500 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -526,7 +526,7 @@
       "year": "2016",
       "price": "31.500 KM",
       "originalPrice": "",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -542,7 +542,7 @@
       "year": "",
       "price": "21.799 KM",
       "originalPrice": "24.900 KM",
-      "updated": "prije 5 dana",
+      "updated": "prije 6 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -558,7 +558,7 @@
       "year": "2020",
       "price": "33.900 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -574,7 +574,7 @@
       "year": "2019",
       "price": "49.999 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -590,7 +590,7 @@
       "year": "2009",
       "price": "5.999 KM",
       "originalPrice": "",
-      "updated": "prije 6 dana",
+      "updated": "prije 7 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -606,7 +606,7 @@
       "year": "2019",
       "price": "15.999 KM",
       "originalPrice": "",
-      "updated": "prije 10 dana",
+      "updated": "prije 11 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -622,7 +622,7 @@
       "year": "2014",
       "price": "34.999 KM",
       "originalPrice": "",
-      "updated": "prije 10 dana",
+      "updated": "prije 11 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -638,7 +638,7 @@
       "year": "2018",
       "price": "17.900 KM",
       "originalPrice": "",
-      "updated": "prije 12 dana",
+      "updated": "prije 13 dana",
       "labels": [
         "Dostupno odmah"
       ]
@@ -653,22 +653,6 @@
       "km": "96.185 km",
       "year": "2016",
       "price": "69.999 KM",
-      "originalPrice": "",
-      "updated": "prije 14 dana",
-      "labels": [
-        "Dostupno odmah"
-      ]
-    },
-    {
-      "id": "79965407",
-      "name": "Kia cee'd / Ceed 1.6 CRDI 2014 Automatik REG 5/2027",
-      "url": "https://hhauto.olx.ba/artikal/kia-ceed-ceed-16-crdi-2014-automatik-reg-52027-79965407",
-      "image": "https://d4n0y8dshd77z.cloudfront.net/listings/79965407/sm/img-1790773402-6d6db4ebda6e.jpg",
-      "condition": "Polovno",
-      "fuel": "dizel",
-      "km": "244.917 km",
-      "year": "2014",
-      "price": "12.999 KM",
       "originalPrice": "",
       "updated": "prije 15 dana",
       "labels": [
@@ -686,7 +670,7 @@
       "year": "2015",
       "price": "17.500 KM",
       "originalPrice": "",
-      "updated": "prije 16 dana",
+      "updated": "prije 17 dana",
       "labels": [
         "Dostupno odmah"
       ]
